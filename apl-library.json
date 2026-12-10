@@ -3,7 +3,7 @@
  "package": "ephem",
  "version": "1.0.0",
  "title": "مكتبة ephem للغة APL",
- "description": "مكتبة ephem للغة APL. كلمات عربية للغة APL تلف حزمة ephem.",
+ "description": "حساب مواضع الكواكب والنجوم بأسماء عربية: المناطق الزمنية وأقمار أورانوس.",
  "entry": "ephem_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
